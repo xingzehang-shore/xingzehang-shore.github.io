@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴走黑料安装包_资源获取指南_安装与使用说明</title>
+<meta name="description" content="暴走黑料安装包资源获取指南，整理安装包版本信息、获取流程、安装步骤与常见问题，帮助你安全、清晰地完成暴走黑料安装包的下载与配置。">
+<meta name="keywords" content="暴走黑料安装包,暴走黑料安装包下载,暴走黑料安装包安装教程">
+<meta name="theme-color" content="#2f3b4d">
+<style>
+  :root{
+    --brand:#2a5f8f;
+    --brand-dark:#1d4468;
+    --accent:#e2762f;
+    --accent-soft:#fbe6d2;
+    --ink:#1c2430;
+    --ink-soft:#4c5766;
+    --line:#d5dde6;
+    --bg:#f4f7fa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(30,52,80,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{color:var(--accent)}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+  .skip:focus{left:8px;top:8px}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(42,95,143,.97);
+    backdrop-filter:blur(6px);
+    color:#fff;
+    box-shadow:0 2px 14px rgba(20,40,65,.18);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:#fff;white-space:nowrap}
+  .logo span{color:var(--accent-soft)}
+  nav.top ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.top a{display:block;padding:.4rem .75rem;border-radius:8px;color:#e8f0f8;font-size:.95rem;transition:background .2s,color .2s}
+  nav.top a:hover,nav.top a:focus{background:rgba(255,255,255,.16);color:#fff;outline:none}
+  .nav-toggle{
+    display:none;background:transparent;border:1.5px solid rgba(255,255,255,.6);
+    color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:.9rem;cursor:pointer;
+  }
+  .nav-toggle:focus{outline:2px solid #fff;outline-offset:2px}
+
+  /* hero */
+  .hero{
+    background:linear-gradient(140deg,#22405d 0%,#2a5f8f 55%,#3f7fb0 100%);
+    color:#fff;padding:3.4rem 0 3.6rem;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;bottom:-14vw;width:38vw;height:38vw;
+    background:radial-gradient(circle,rgba(226,118,47,.32),transparent 65%);border-radius:50%;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+  .hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);margin-bottom:.7rem}
+  .hero p.lead{color:#dbe8f4;font-size:1.03rem;margin:0 0 1.4rem;max-width:34em}
+  .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;padding:0;list-style:none}
+  .badges li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.25rem .7rem;border-radius:999px;font-size:.82rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-block;padding:.7rem 1.3rem;border-radius:10px;font-weight:600;
+    border:1.5px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn:focus-visible{outline:3px solid #ffd9a8;outline-offset:2px}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#c9621f;transform:translateY(-2px);box-shadow:0 8px 18px rgba(226,118,47,.35);color:#fff}
+  .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+  }
+  .hero-card h2{font-size:1rem;color:#ffd9a8;margin:0 0 .6rem}
+  .hero-card ul{margin:0;padding-left:1.1rem;color:#e6eef6;font-size:.9rem}
+  .hero-card li{margin-bottom:.35rem}
+
+  /* sections */
+  section{padding:3.2rem 0}
+  section.alt{background:#fff}
+  .sec-head{max-width:46em;margin-bottom:1.8rem}
+  .sec-head h2{font-size:clamp(1.3rem,2.9vw,1.75rem);position:relative;padding-left:.75rem}
+  .sec-head h2::before{content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;background:var(--accent)}
+  .sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+
+  .grid{display:grid;gap:1.2rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(30,52,80,.15);border-color:#b9cde0}
+  .card h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.5rem}
+  .card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+  .card .tag{display:inline-block;font-size:.75rem;background:var(--accent-soft);color:#9a4d13;padding:.15rem .55rem;border-radius:999px;margin-bottom:.6rem}
+
+  /* steps */
+  .steps{counter-reset:s;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr)}
+  .step{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.1rem;position:relative;box-shadow:var(--shadow);
+  }
+  .step::before{
+    counter-increment:s;content:counter(s);
+    position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:50%;
+    background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+  }
+  .step h3{margin:.7rem 0 .4rem;font-size:1rem;color:var(--brand-dark)}
+  .step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+  .filter-bar input[type="search"]{
+    flex:1 1 240px;min-width:0;padding:.6rem .9rem;border:1.5px solid var(--line);
+    border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(42,95,143,.16)}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.42rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .result-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem}
+  .empty{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center;color:var(--ink-soft)}
+
+  /* faq */
+  details.faq{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.75rem;overflow:hidden;
+  }
+  details.faq summary{
+    list-style:none;cursor:pointer;padding:.95rem 1.1rem;font-weight:600;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--brand-dark);
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s}
+  details.faq[open] summary::after{content:"－"}
+  details.faq summary:hover{background:#f7fafd}
+  details.faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  details.faq .faq-body{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem}
+
+  /* interaction panel */
+  .action-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.4rem}
+  .act{
+    background:#fff;border:1.5px solid var(--line);color:var(--ink-soft);
+    padding:.5rem .95rem;border-radius:10px;font-size:.9rem;cursor:pointer;transition:all .18s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#9a4d13}
+  .act:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .back-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 6px 16px rgba(30,52,80,.28);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .back-top.show{opacity:1;pointer-events:auto}
+  .back-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+  .back-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* footer */
+  footer.site{background:#1d2a38;color:#c3d0dd;padding:2.4rem 0 1.4rem;font-size:.9rem}
+  footer.site .fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+  footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+  footer.site ul{list-style:none;margin:0;padding:0}
+  footer.site li{margin-bottom:.35rem}
+  footer.site a{color:#a9bccf}
+  footer.site a:hover{color:var(--accent-soft)}
+  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;text-align:center;font-size:.82rem;color:#8fa2b4}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    footer.site .fgrid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .bar{flex-wrap:wrap}
+    .nav-toggle{display:inline-block}
+    nav.top{flex-basis:100%;display:none}
+    nav.top.open{display:block}
+    nav.top ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .7rem}
+    nav.top a{padding:.55rem .7rem}
+    .g3,.g2,.steps{grid-template-columns:1fr}
+    .hero{padding:2.4rem 0 2.6rem}
+    section{padding:2.3rem 0}
+    footer.site .fgrid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">暴走黑料<span>安装包</span></div>
+    <button class="nav-toggle" id="navToggle" aria-controls="topnav" aria-expanded="false">☰ 菜单</button>
+    <nav class="top" id="topnav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">版本概览</a></li>
+        <li><a href="#flow">获取流程</a></li>
+        <li><a href="#versions">安装包筛选</a></li>
+        <li><a href="#notes">使用说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>暴走黑料安装包：一页看清获取、安装与配置</h1>
+        <p class="lead">围绕暴走黑料安装包的版本信息、下载前准备、安装步骤与后续配置，本页整理了完整、可对照的说明内容，帮助你少走弯路，用更清晰的方式完成整个流程。</p>
+        <ul class="badges">
+          <li>版本信息梳理</li>
+          <li>安装步骤对照</li>
+          <li>常见问题速查</li>
+          <li>持续更新说明</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#versions">查看安装包列表</a>
+          <a class="btn btn-ghost" href="#flow">了解获取流程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="页面速览">
+        <h2>本页速览</h2>
+        <ul>
+          <li>安装包版本与适用平台对照</li>
+          <li>下载前的设备与存储检查要点</li>
+          <li>四步完成安装与首次配置</li>
+          <li>安装常见报错的排查方向</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <section id="overview" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>暴走黑料安装包的整体情况</h2>
+        <p>安装包本身只是一个承载载体，真正影响体验的是版本匹配度、来源清晰度和安装后的配置方式。下面从三个角度说明暴走黑料安装包应当被怎样理解与对待。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">版本层面</span>
+          <h3>版本号决定体验差异</h3>
+          <p>暴走黑料安装包会随功能调整持续迭代，不同版本在界面结构、加载速度与稳定性上存在差别。安装前先确认版本号与更新说明，可以避免装到与当前系统不匹配的旧包。</p>
+        </article>
+        <article class="card">
+          <span class="tag">来源层面</span>
+          <h3>来源清晰比下载速度更重要</h3>
+          <p>选择安装包时应优先关注来源是否清晰、校验信息是否完整。完整保留原始文件名与校验值，比盲目追求下载速度更能降低后续安装失败的概率。</p>
+        </article>
+        <article class="card">
+          <span class="tag">配置层面</span>
+          <h3>安装只是第一步</h3>
+          <p>完成暴走黑料安装包安装后，还需要进行权限授予、存储路径与基础偏好设置。把这几项一次性配置到位，后续使用中遇到的卡顿与闪退会明显减少。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>获取与安装暴走黑料安装包的四步流程</h2>
+        <p>把复杂的准备与安装拆成四个可核对的步骤，每一步都有明确的完成标志，方便逐项检查。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认设备与存储</h3>
+          <p>检查系统版本、可用存储空间与已安装的同类组件，避免因空间不足或版本冲突导致安装中断。</p>
+        </article>
+        <article class="step">
+          <h3>获取匹配的安装包</h3>
+          <p>依据平台与版本号选择对应的暴走黑料安装包，记录文件名与校验信息，便于后续核对。</p>
+        </article>
+        <article class="step">
+          <h3>完成安装与授权</h3>
+          <p>按提示逐步执行安装，并在首次启动时完成必要的权限确认，避免中途跳过关键选项。</p>
+        </article>
+        <article class="step">
+          <h3>首次配置与验证</h3>
+          <p>设置存储路径与基础偏好，启动后做一次简单验证，确认主要功能可正常加载。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="versions" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>安装包版本筛选</h2>
+        <p>通过关键词或平台标签快速定位所需版本。输入内容会实时过滤下方列表，点击标签可切换平台范围。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="pkgSearch" placeholder="输入版本号、平台或说明关键词，例如 3.8、安卓、精简" aria-label="筛选安装包">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="安卓" aria-pressed="false">安卓</button>
+        <button class="chip" type="button" data-filter="桌面" aria-pressed="false">桌面端</button>
+        <button class="chip" type="button" data-filter="精简" aria-pressed="false">精简</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 6 个版本条目</p>
+
+      <div class="grid g3" id="pkgList">
+        <article class="card" data-tags="安卓 精简">
+          <span class="tag">安卓 · 精简</span>
+          <h3>暴走黑料安装包 3.8.2 精简版</h3>
+          <p>去掉冗余组件的轻量版本，占用空间更小，适合存储紧张的设备。首次启动速度较快，适合日常使用场景。</p>
+        </article>
+        <article class="card" data-tags="安卓">
+          <span class="tag">安卓 · 标准</span>
+          <h3>暴走黑料安装包 3.8.2 标准版</h3>
+          <p>功能完整、兼容性较稳妥的常规版本，界面与交互细节经过多轮调整，适合大多数安卓设备安装使用。</p>
+        </article>
+        <article class="card" data-tags="桌面">
+          <span class="tag">桌面端 · 稳定</span>
+          <h3>暴走黑料安装包 3.7.9 桌面版</h3>
+          <p>面向桌面环境的稳定条目，支持更宽的窗口布局，适合需要在较大屏幕上长时间使用的场景。</p>
+        </article>
+        <article class="card" data-tags="桌面 精简">
+          <span class="tag">桌面端 · 精简</span>
+          <h3>暴走黑料安装包 3.7.5 轻量版</h3>
+          <p>精简了非必要模块的桌面版本，启动更轻快，适合配置较低的老旧设备，但部分扩展能力需要另行开启。</p>
+        </article>
+        <article class="card" data-tags="安卓">
+          <span class="tag">安卓 · 测试</span>
+          <h3>暴走黑料安装包 3.9.0 测试版</h3>
+          <p>包含新交互调整的测试条目，稳定性仍在观察中，建议在非主力设备上先做小范围体验。</p>
+        </article>
+        <article class="card" data-tags="桌面">
+          <span class="tag">桌面端 · 兼容</span>
+          <h3>暴走黑料安装包 3.6.8 兼容版</h3>
+          <p>针对较旧系统环境保留的兼容条目，解决了部分老旧设备上的启动异常问题，适合无法升级系统的场景。</p>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有匹配的版本条目，请尝试更换关键词，或点击“全部”查看完整列表。</p>
+
+      <div class="action-row">
+        <button class="act" type="button" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="act" type="button" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" type="button" id="copyBtn">🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>暴走黑料安装包使用说明与排查要点</h2>
+        <p>安装过程中的多数问题都有明确成因。以下内容按准备、安装、运行三个阶段整理，供对照排查。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>安装前的三项检查</h3>
+          <p>确认系统版本满足要求、存储空间留有余量、旧版本已完整卸载。三项检查完成后，暴走黑料安装包的安装成功率会显著提升，也能减少运行时的异常提示。</p>
+        </article>
+        <article class="card">
+          <h3>安装中断的常见原因</h3>
+          <p>安装中断多与存储不足、权限未授予或安装包不完整有关。重新获取安装包并核对校验信息，通常是解决此类问题最直接的方式。</p>
+        </article>
+        <article class="card">
+          <h3>首次启动闪退的处理</h3>
+          <p>首次启动闪退通常与权限、缓存或系统兼容性相关。可尝试清除缓存后重新启动，必要时改用兼容版条目进行安装测试。</p>
+        </article>
+        <article class="card">
+          <h3>长期使用的维护建议</h3>
+          <p>定期清理缓存、保留一份可用的暴走黑料安装包备份、关注版本更新说明，能够让后续升级过程更加顺畅，避免因版本跨度太大而需要重新配置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于暴走黑料安装包的常见问题</h2>
+        <p>点击问题可展开查看说明，再次点击即可收起。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>安装包版本应该怎么选？</summary>
+        <div class="faq-body">优先选择与当前系统版本匹配、且标注为稳定或标准版的条目。如果设备存储紧张，可以考虑精简版；如果系统较旧，则建议选择兼容版。测试版仅适合少量体验，不建议作为日常使用的主力版本。</div>
+      </details>
+      <details class="faq">
+        <summary>下载后安装失败怎么办？</summary>
+        <div class="faq-body">先核对文件大小与校验信息，确认安装包在下载过程中没有损坏；其次检查存储空间是否充足；最后确认系统是否允许安装来源。排除这三项后仍失败，可更换其他版本条目重新尝试。</div>
+      </details>
+      <details class="faq">
+        <summary>安装完成后需要做哪些配置？</summary>
+        <div class="faq-body">建议完成权限授予、存储路径确认与基础偏好设置三项。权限决定基础功能是否可用，存储路径影响后续文件管理，偏好设置则决定界面与交互的默认表现。</div>
+      </details>
+      <details class="faq">
+        <summary>版本更新后需要重新安装吗？</summary>
+        <div class="faq-body">同系列版本通常支持覆盖更新，但跨版本跨度较大时，建议先卸载旧版本再安装新版本的暴走黑料安装包，以避免残留配置引发异常。</div>
+      </details>
+
+      <div class="action-row">
+        <button class="act" type="button" id="shareBtn">📤 分享给朋友</button>
+        <button class="act" type="button" id="topBtn2">↑ 回到顶部</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>暴走黑料安装包</h4>
+        <p>专注整理安装包版本信息、获取流程与安装说明的参考页面，内容随版本迭代持续更新，帮助你更清晰地完成下载与配置。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">版本概览</a></li>
+          <li><a href="#flow">获取流程</a></li>
+          <li><a href="#versions">安装包筛选</a></li>
+          <li><a href="#notes">使用说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#main">回到主要内容</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 暴走黑料安装包参考页面 · 内容仅用于安装说明与版本信息整理</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('topnav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  var search = document.getElementById('pkgSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#pkgList .card'));
+  var note = document.getElementById('resultNote');
+  var empty = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function render(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var tags = el.getAttribute('data-tags') || '';
+      var text = el.textContent.toLowerCase() + ' ' + tags.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      if(tagOk && qOk){ el.style.display = ''; shown++; }
+      else { el.style.display = 'none'; }
+    });
+    note.textContent = '当前显示 ' + shown + ' 个版本条目';
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+  search.addEventListener('input', render);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-filter');
+      render();
+    });
+  });
+  render();
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = parseInt(likeCount.textContent,10) - 1;
+      likeBtn.firstChild.textContent = '👍 有帮助 ';
+    } else {
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = parseInt(likeCount.textContent,10) + 1;
+      likeBtn.firstChild.textContent = '👍 已点赞 ';
+      showToast('感谢反馈，已为你记录');
+    }
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆ 收藏本页' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已收藏本页');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('请复制页面链接分享给朋友');
+    }
+  });
+
+  var backTop = document.getElementById('backTop');
+  var topBtn2 = document.getElementById('topBtn2');
+  function toTop(){
+    if(navigator.userAgent.indexOf('Safari') !== -1 || true){
+      window.scrollTo({top:0, behavior:'smooth'});
+    }
+  }
+  backTop.addEventListener('click', toTop);
+  topBtn2.addEventListener('click', toTop);
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "暴走黑料安装包",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "暴走黑料安装包资源获取指南，整理版本信息、获取流程、安装步骤与常见问题。"
+    },
+    {
+      "@type": "Organization",
+      "name": "暴走黑料安装包",
+      "url": "https://example.com/",
+      "description": "提供暴走黑料安装包版本信息与安装说明的参考页面。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "安装包版本应该怎么选？",
+          "acceptedAnswer": {"@type": "Answer", "text": "优先选择与当前系统版本匹配、且标注为稳定或标准版的条目；存储紧张可选精简版，系统较旧可选兼容版。"}
+        },
+        {
+          "@type": "Question",
+          "name": "下载后安装失败怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "核对文件大小与校验信息，检查存储空间，确认系统允许安装来源；仍失败可更换其他版本条目。"}
+        },
+        {
+          "@type": "Question",
+          "name": "安装完成后需要做哪些配置？",
+          "acceptedAnswer": {"@type": "Answer", "text": "完成权限授予、存储路径确认与基础偏好设置三项即可。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
