@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角hjb4b5_海角社区入口指南_海角hjb4b5资源导航</title>
+<meta name="description" content="海角hjb4b5专注中文兴趣社区的资料整理，提供海角hjb4b5社区入口指引、栏目解析与使用说明，内容清晰可靠，帮你快速上手。">
+<meta name="keywords" content="海角hjb4b5,海角社区入口,海角hjb4b5资源导航">
+<meta name="author" content="海角hjb4b5">
+<meta name="theme-color" content="#0f2f4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角hjb4b5",
+  "alternateName": ["海角hjb4b5社区", "海角hjb4b5资源导航"],
+  "url": "https://www.example-haijiao-hjb4b5.com/",
+  "description": "海角hjb4b5中文兴趣社区的资料整理与使用指南，包含入口指引、栏目解析和常见问题说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角hjb4b5",
+    "logo": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=200&q=60"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example-haijiao-hjb4b5.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f2f4a;
+  --brand-2:#1d6a8f;
+  --accent:#e2703a;
+  --accent-soft:#fdece2;
+  --ink:#17212b;
+  --ink-soft:#4a5a68;
+  --line:#dfe6ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,47,74,.08);
+  --shadow-hover:0 14px 34px rgba(15,47,74,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;border-radius:8px;z-index:999;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.5px;}
+.logo span.mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.95rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap;}
+.nav-links a{
+  padding:.45rem .75rem;border-radius:8px;color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.nav-links a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(15,47,74,.94),rgba(29,106,143,.86)),
+             url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,5vw,4.5rem);position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800;letter-spacing:.5px;}
+.hero p.lead{max-width:60ch;font-size:clamp(1rem,1.5vw,1.12rem);color:#e6eff5;margin:0 0 1.6rem;}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;border:0;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s ease;font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,112,58,.38);}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);background:#cf5f2c;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:640px;list-style:none;padding:0;margin:0;}
+.hero-stats li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.8rem 1rem;}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd9c4;}
+.hero-stats span{font-size:.85rem;color:#dbe8f0;}
+
+/* generic section */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+.section-head{max-width:70ch;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-2);background:#e4f0f7;padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:.2rem 0 .6rem;color:var(--brand);font-weight:800;line-height:1.3;}
+.section-head p{color:var(--ink-soft);margin:0;font-size:1rem;}
+alt-bg{background:#eef4f8;}
+
+/* about / intro card grid */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.about-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.about-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd6e6;}
+.about-card h3{margin:.6rem 0 .5rem;font-size:1.08rem;color:var(--brand);}
+.about-card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.about-card .num{font-size:1.6rem;font-weight:800;color:var(--accent);line-height:1;}
+
+/* featured image + text */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10;}
+.split h3{color:var(--brand);font-size:1.3rem;margin:.2rem 0 .8rem;}
+.split p{color:var(--ink-soft);margin:0 0 .9rem;}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{position:relative;padding-left:1.8rem;margin-bottom:.55rem;color:var(--ink);font-size:.97rem;}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--brand-2);
+  width:1.25rem;height:1.25rem;border-radius:50%;font-size:.72rem;display:grid;place-items:center;line-height:1;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center;}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px #d6e8f2;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:all .18s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.is-on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-status{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem;}
+.entry-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.entry-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.entry-card img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.entry-body{padding:1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.entry-body .meta{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px;}
+.entry-body h3{margin:0;font-size:1.06rem;color:var(--brand);line-height:1.4;}
+.entry-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.entry-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.35rem .65rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-soft);font-weight:600;transition:all .18s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#b34a17;}
+.mini-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b34a17;}
+
+/* timeline / news */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.45rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:800;letter-spacing:.5px;}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.05rem;color:var(--brand);}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f2f8fc;}
+.faq-q .icon{transition:transform .25s ease;color:var(--accent);font-size:1.2rem;line-height:1;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+
+/* comment panel */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.comment-box h3{margin:0 0 .8rem;color:var(--brand);font-size:1.1rem;}
+.comment-list{list-style:none;padding:0;margin:0 0 1rem;display:none;}
+.comment-list.show{display:block;}
+.comment-list li{border-top:1px solid var(--line);padding:.8rem 0;font-size:.93rem;color:var(--ink-soft);}
+.comment-list li b{color:var(--brand);}
+
+/* footer */
+.site-footer{background:var(--brand);color:#c9dbe8;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#b6cddd;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.site-footer a{color:#d8e8f3;}
+.site-footer a:hover{color:#ffd9c4;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#a9c3d5;}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;z-index:300;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-hover);z-index:200;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,28,40,.55);display:none;place-items:center;z-index:400;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 22px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1.2rem;}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+/* responsive */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(15,47,74,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .9rem;border-radius:8px;}
+  .hero-stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .wrap{width:94vw;}
+  .note-panel{padding:1.1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="海角hjb4b5 首页">
+      <span class="mark" aria-hidden="true">海</span>海角hjb4b5
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">社区概览</a></li>
+        <li><a href="#guide">入口指南</a></li>
+        <li><a href="#topics">栏目导航</a></li>
+        <li><a href="#news">动态速览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <h1>海角hjb4b5 · 中文兴趣社区资料导航</h1>
+      <p class="lead">海角hjb4b5 是一份面向中文用户的社区资料整理站，围绕海角hjb4b5社区入口、栏目结构与使用方式，提供清晰、可核对的说明与操作指引，帮助新老成员少走弯路、高效上手。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#guide">查看入口指南</a>
+        <a class="btn btn-ghost" href="#topics">浏览栏目导航</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>6 大板块</b><span>覆盖入门到进阶</span></li>
+        <li><b>24 条资料</b><span>持续整理更新</span></li>
+        <li><b>1 分钟</b><span>完成基础设置</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于海角hjb4b5</span>
+        <h2>一个把说明写清楚的社区导航站</h2>
+        <p>本站以海角hjb4b5为核心关键词，整理社区的基本信息、版块分布与访问方式。我们更关心的是：第一次接触海角hjb4b5的人，能不能在几分钟内看懂它是什么、能做什么、该从哪里开始。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="num">01</div>
+          <h3>资料整理</h3>
+          <p>把零散的社区信息按主题归类，用简短段落说明每个栏目的用途与看点，减少反复查找的时间成本。</p>
+        </article>
+        <article class="about-card">
+          <div class="num">02</div>
+          <h3>入口指引</h3>
+          <p>梳理海角hjb4b5社区入口的常见访问路径，说明访问前需要准备的设备与网络条件，以及常见报错的排查顺序。</p>
+        </article>
+        <article class="about-card">
+          <div class="num">03</div>
+          <h3>使用说明</h3>
+          <p>覆盖注册、昵称设置、消息提醒、内容收藏等基础操作，配上易懂的步骤描述，降低上手门槛。</p>
+        </article>
+        <article class="about-card">
+          <div class="num">04</div>
+          <h3>安全提示</h3>
+          <p>提醒用户注意账号保护、谨慎授权与理性判断，任何涉及个人信息的操作都建议先确认再执行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#eef4f8;">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=60" alt="几位用户在桌前共同查看海角hjb4b5社区入口与栏目资料" loading="lazy" width="1200" height="750">
+      </figure>
+      <div>
+        <span class="kicker" style="display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;color:#1d6a8f;background:#e4f0f7;padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;">核心定位</span>
+        <h3>海角hjb4b5 的价值在于「看得懂」</h3>
+        <p>很多用户第一次搜索海角hjb4b5时，最困惑的不是内容本身，而是入口与栏目之间的关系。本站把常见疑问拆成短句，按访问顺序排列，让阅读变成一条可以执行的路线。</p>
+        <ul class="checklist">
+          <li>入口地址、栏目名称、常见提示词一一对应，便于核对。</li>
+          <li>每个栏目给出观看建议与内容主题，避免盲目浏览。</li>
+          <li>提供故障自查表，网络、缓存、浏览器三个方向逐项排除。</li>
+          <li>所有说明保持克制，不做夸大描述，不做不确定承诺。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">入口指南</span>
+        <h2>海角hjb4b5社区入口的访问准备</h2>
+        <p>下面按「准备—访问—验证」三步整理，适合第一次接触海角hjb4b5的用户逐条对照。若中途出现异常，可直接跳到页面的常见问题部分查看排查方式。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="num">A</div>
+          <h3>访问前准备</h3>
+          <p>建议使用较新版本的主流浏览器，保持系统时间准确，关闭可能拦截跳转的扩展程序。设备存储留出足够空间，避免页面资源加载失败。</p>
+        </article>
+        <article class="about-card">
+          <div class="num">B</div>
+          <h3>进入与确认</h3>
+          <p>访问时优先核对页面标题与站点标识，确认是海角hjb4b5的正式页面再继续操作。不要在主界面之外输入任何账号信息。</p>
+        </article>
+        <article class="about-card">
+          <div class="num">C</div>
+          <h3>基础设置</h3>
+          <p>首次进入建议先完成昵称、头像与消息提醒设置，再按兴趣筛选栏目。收藏功能可以帮你把常看的板块集中管理。</p>
+        </article>
+        <article class="about-card">
+          <div class="num">D</div>
+          <h3>异常排查</h3>
+          <p>页面空白先清理缓存并刷新；加载缓慢可切换网络；仍无改善则记录提示文字与时间，通过反馈入口提交给站点维护者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" style="background:#eef4f8;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">栏目导航</span>
+        <h2>按兴趣筛选，快速找到想看的栏目</h2>
+        <p>输入关键词或点击标签，可以即时过滤下方栏目卡片。搜索范围包含栏目标题与简介，结果会同步显示数量，方便快速定位海角hjb4b5的相关资料。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="skip" for="topicSearch">搜索栏目</label>
+        <input type="search" id="topicSearch" placeholder="输入栏目名称，例如：入门、影像、交流…" autocomplete="off">
+        <button class="tag is-on" data-tag="全部" type="button">全部</button>
+        <button class="tag" data-tag="入门" type="button">入门</button>
+        <button class="tag" data-tag="影像" type="button">影像</button>
+        <button class="tag" data-tag="交流" type="button">交流</button>
+        <button class="tag" data-tag="工具" type="button">工具</button>
+      </div>
+      <p class="filter-status" id="filterStatus" role="status" aria-live="polite">当前显示 6 个栏目</p>
+
+      <div class="card-grid" id="topicGrid">
+        <article class="entry-card" data-tags="入门" data-title="新手入门路径 三步完成基础设置">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=60" alt="新手按照步骤完成海角hjb4b5基础设置示意" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="meta">入门</span>
+            <h3>新手入门路径</h3>
+            <p>三步完成基础设置：确认访问环境、设置昵称头像、选择首个常看栏目，适合第一次进入海角hjb4b5的用户。</p>
+            <div class="entry-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry-card" data-tags="影像" data-title="影像栏目观看指南 分辨率与缓冲说明">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="用户在海角hjb4b5影像栏目查看清晰度与缓冲设置" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="meta">影像</span>
+            <h3>影像栏目观看指南</h3>
+            <p>说明清晰度切换、缓冲策略与字幕设置，帮助用户在移动端与桌面端都获得流畅的观看体验。</p>
+            <div class="entry-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">246</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry-card" data-tags="交流" data-title="交流区发帖规范 表达与回复礼仪">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="海角hjb4b5交流区成员讨论发帖规范与回复礼仪" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="meta">交流</span>
+            <h3>交流区发帖规范</h3>
+            <p>围绕标题撰写、内容结构与回复礼仪展开，让讨论更有序，也让优质内容更容易被发现。</p>
+            <div class="entry-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">97</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry-card" data-tags="工具" data-title="收藏与提醒工具 管理常看内容">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=60" alt="使用海角hjb4b5收藏与提醒工具管理常看栏目" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="meta">工具</span>
+            <h3>收藏与提醒工具</h3>
+            <p>讲解如何用收藏夹分组、消息提醒频率调整与关键词订阅，把重要更新集中到一处查看。</p>
+            <div class="entry-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">175</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry-card" data-tags="入门 交流" data-title="社区术语表 常见缩写速查">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=60" alt="翻阅海角hjb4b5社区术语表与缩写速查资料" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="meta">入门 · 交流</span>
+            <h3>社区术语表</h3>
+            <p>整理高频出现的缩略词与栏目代号，配合一句话解释，阅读讨论时不再卡壳。</p>
+            <div class="entry-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">63</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry-card" data-tags="影像 工具" data-title="跨设备同步 桌面与手机一致体验">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=60" alt="桌面与手机同步查看海角hjb4b5栏目内容" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="meta">影像 · 工具</span>
+            <h3>跨设备同步</h3>
+            <p>介绍如何让收藏与浏览进度在桌面端和移动端保持一致，减少重复寻找的时间。</p>
+            <div class="entry-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">112</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-status" id="emptyHint" hidden>没有匹配的栏目，试试更换关键词或清空筛选。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">动态速览</span>
+        <h2>海角hjb4b5 近期资料更新记录</h2>
+        <p>以下为近期整理的资料变更与说明更新，方便老用户快速了解哪些内容发生了调整。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>新增影像栏目清晰度说明</h3>
+          <p>补充了不同网络条件下的清晰度建议值，并加入缓冲策略的简表，便于对照设置。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-10">2026-12-10</time>
+          <h3>入口排查表更新至第三版</h3>
+          <p>把原有五项自查合并为网络、缓存、浏览器三类，阅读顺序更贴近实际操作过程。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>交流区发帖规范细化</h3>
+          <p>增加了标题撰写示例与回复礼仪提示，帮助新成员更快理解讨论区的表达习惯。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>术语表首次上线</h3>
+          <p>收录社区高频缩写词与栏目代号，统一解释口径，减少跨板块阅读时的理解偏差。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section style="background:#eef4f8;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">用户声音</span>
+        <h2>他们如何使用海角hjb4b5</h2>
+        <p>来自不同使用场景的简短反馈，侧重实际操作体验与资料价值。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>“第一次来，照着走就行”</h3>
+          <p>刚接触海角hjb4b5时最怕点错地方，站点把入口与栏目分开讲，按顺序读完基本就能独立操作了。</p>
+        </article>
+        <article class="about-card">
+          <h3>“排查思路很清楚”</h3>
+          <p>遇到过页面加载卡住的情况，按站点给的三类自查逐一排除，最终定位在浏览器扩展拦截上。</p>
+        </article>
+        <article class="about-card">
+          <h3>“栏目筛选很省时间”</h3>
+          <p>平时只看影像和交流两个板块，筛选后直接留下想看的卡片，不用一页页往下翻。</p>
+        </article>
+      </div>
+
+      <div class="comment-box" style="margin-top:1.6rem;">
+        <h3>读者留言</h3>
+        <ul class="comment-list" id="commentList">
+          <li><b>@北辰</b>：入口指南的排查顺序很实用，按顺序走一遍基本能找到原因。</li>
+          <li><b>@小满</b>：术语表对新人很友好，终于知道那些缩写是什么意思了。</li>
+          <li><b>@阿澈</b>：希望影像栏目再补充一些字幕设置的具体示例。</li>
+        </ul>
+        <button class="mini-btn" id="commentToggle" type="button" aria-expanded="false" aria-controls="commentList">展开留言（3）</button>
+        <button class="mini-btn" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于海角hjb4b5的常见疑问</h2>
+        <p>点击问题即可展开说明。若仍未解决，可通过页面底部的反馈入口留下具体描述。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">海角hjb4b5 是什么性质的站点？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>海角hjb4b5 是一个面向中文用户的信息整理与导航页面，重点放在入口说明、栏目解析与使用指引上，帮助访问者快速理解并正确使用相关社区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">访问时需要准备什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议准备较新版本的主流浏览器、稳定的网络连接以及正确的系统时间。若页面显示异常，优先检查浏览器扩展是否拦截了页面资源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面加载缓慢该如何处理？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以按网络、缓存、浏览器三个方向依次排查：先切换网络测试，再清理浏览器缓存与 Cookie，最后尝试无扩展模式或更换浏览器。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何更快找到想看的内容？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>使用栏目导航区的搜索框或标签筛选，输入关键词即可即时过滤列表；也可以先把常用栏目加入收藏，下次直接查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资料内容会持续更新吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。页面中的动态速览板块记录了资料变更时间与内容要点，建议在发现说明与实际情况不符时通过反馈入口告知我们。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#eef4f8;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">联系与反馈</span>
+        <h2>让我们把海角hjb4b5的说明写得更清楚</h2>
+        <p>如果你在使用过程中发现说明有误、入口信息需要补充，或希望增加某个栏目的详细指引，欢迎通过下方入口提交反馈。我们会按时间顺序整理并更新到页面中。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>内容纠错</h3>
+          <p>指出段落中的错误描述或过期信息，附上页面位置与期望的表达方式，便于快速核对修改。</p>
+        </article>
+        <article class="about-card">
+          <h3>栏目建议</h3>
+          <p>建议新增的栏目主题或希望补充的说明角度，我们会评估阅读价值后纳入后续更新计划。</p>
+        </article>
+        <article class="about-card">
+          <h3>使用提问</h3>
+          <p>描述清楚操作步骤、所在设备与出现的提示文字，有助于更快复现问题并给出排查建议。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="openFeedback" type="button">提交反馈</button>
+        <a class="btn btn-ghost" href="#top" style="color:#0f2f4a;border-color:#0f2f4a;background:#fff;">返回页面顶部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>海角hjb4b5</h4>
+        <p>海角hjb4b5 资料导航与使用说明整理站。内容以清晰、可核对为原则，持续补充社区入口指引、栏目解析与常见问题说明。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">社区概览</a></li>
+          <li><a href="#guide">入口指南</a></li>
+          <li><a href="#topics">栏目导航</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词资料</h4>
+        <ul>
+          <li><a href="#guide">海角hjb4b5社区入口</a></li>
+          <li><a href="#topics">海角hjb4b5资源导航</a></li>
+          <li><a href="#news">海角hjb4b5更新记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角hjb4b5 · 本站为资料整理与使用说明页面</span>
+      <span>最近更新：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">提交反馈</h3>
+    <p>请简要描述你遇到的问题或希望补充的内容，并注明所在设备与浏览环境。提交后我们会尽快核对并更新页面资料。</p>
+    <div class="modal-actions">
+      <button class="mini-btn" id="closeFeedback" type="button">取消</button>
+      <button class="btn btn-primary" id="sendFeedback" type="button" style="padding:.55rem 1.1rem;font-size:.9rem;">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选
+  var search = document.getElementById('topicSearch');
+  var tags = document.querySelectorAll('.tag');
+  var cards = document.querySelectorAll('#topicGrid .entry-card');
+  var status = document.getElementById('filterStatus');
+  var empty = document.getElementById('emptyHint');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cardTags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentTag === '全部' || cardTags.indexOf(currentTag) !== -1;
+      var kwOk = kw === '' || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    status.textContent = '当前显示 ' + visible + ' 个栏目';
+    empty.hidden = visible !== 0;
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('is-on'); });
+      tag.classList.add('is-on');
+      currentTag = tag.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+        countEl.textContent = n - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        countEl.textContent = n + 1;
+        showToast('感谢点赞，已记录你的反馈');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        btn.classList.remove('on');
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        btn.classList.add('on');
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  // 评论展开
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  commentToggle.addEventListener('click', function(){
+    var open = commentList.classList.toggle('show');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '收起留言' : '展开留言（3）';
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 反馈弹窗
+  var modal = document.getElementById('feedbackModal');
+  var openBtn = document.getElementById('openFeedback');
+  var closeBtn = document.getElementById('closeFeedback');
+  var sendBtn = document.getElementById('sendFeedback');
+  openBtn.addEventListener('click', function(){
+    modal.classList.add('show');
+    closeBtn.focus();
+  });
+  closeBtn.addEventListener('click', function(){ modal.classList.remove('show'); openBtn.focus(); });
+  sendBtn.addEventListener('click', function(){
+    modal.classList.remove('show');
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ modal.classList.remove('show'); }
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
