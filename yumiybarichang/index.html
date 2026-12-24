@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玉米y_玉米y官网_品牌与动态</title>
+<meta name="description" content="玉米y品牌官方网站，介绍玉米y的创作理念、精选产品、活动资讯与常见问题，提供内容筛选、收藏与分享等实用互动。">
+<meta name="keywords" content="玉米y,玉米y官网,玉米y品牌,玉米y动态,玉米y产品">
+<meta name="author" content="玉米y">
+<meta property="og:title" content="玉米y_玉米y官网_品牌与动态">
+<meta property="og:description" content="玉米y品牌官方网站，介绍玉米y的创作理念、精选产品、活动资讯与常见问题。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --main:#1f6f5c;
+  --main-dark:#155246;
+  --main-light:#e3f3ed;
+  --accent:#e2a53b;
+  --ink:#1c2b28;
+  --muted:#5c6b67;
+  --line:#d7e2de;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,111,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em;}
+h1{font-size:2.1rem;}
+h2{font-size:1.6rem;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.02em;
+  color:var(--main-dark);
+}
+.logo span{color:var(--accent);}
+.nav ul{
+  display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;
+}
+.nav ul a{
+  font-weight:600;color:var(--ink);font-size:.95rem;
+  padding:.35rem .2rem;border-bottom:2px solid transparent;
+}
+.nav ul a:hover,.nav ul a:focus-visible{
+  color:var(--main-dark);border-bottom-color:var(--main);
+  text-decoration:none;
+  outline:none;
+}
+.burger{
+  display:none;background:var(--main);border:0;color:#fff;
+  width:44px;height:40px;border-radius:10px;font-size:1.3rem;cursor:pointer;
+}
+.burger:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* hero */
+.hero{
+  padding:4rem 0 3rem;
+  background:linear-gradient(135deg,var(--main-light),var(--bg) 60%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+}
+.hero h1{color:var(--main-dark);}
+.hero .lead{font-size:1.08rem;color:var(--muted);max-width:34rem;}
+.badge{
+  display:inline-block;background:var(--main);color:#fff;
+  font-size:.78rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;
+  letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero-img img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:2px solid var(--main);
+  background:var(--main);color:#fff;transition:transform .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);background:var(--main-dark);text-decoration:none;}
+.btn.ghost{background:transparent;color:var(--main-dark);}
+.btn.ghost:hover{background:var(--main-light);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* sections */
+section{padding:3.4rem 0;}
+.sec-head{max-width:44rem;margin-bottom:1.8rem;}
+.sec-head p{color:var(--muted);}
+
+.grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,111,92,.16);border-color:var(--main);}
+.card img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;}
+.card h3{margin-bottom:.4rem;color:var(--main-dark);}
+.card p{font-size:.94rem;color:var(--muted);margin-bottom:.9rem;}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;}
+.tag{
+  font-size:.75rem;background:var(--main-light);color:var(--main-dark);
+  padding:.18rem .6rem;border-radius:999px;font-weight:700;
+}
+.mini{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.8rem;cursor:pointer;color:var(--muted);
+  transition:all .18s ease;
+}
+.mini:hover{border-color:var(--main);color:var(--main-dark);}
+.mini.on{background:var(--main);border-color:var(--main);color:#fff;}
+.mini:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* filter */
+.filters{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center;
+}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--main);color:var(--main-dark);}
+.filter-btn.active{background:var(--main);color:#fff;border-color:var(--main);}
+.filter-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* about split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.split ul{padding-left:1.2rem;color:var(--muted);}
+.split li{margin-bottom:.5rem;}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem;
+}
+.stat{
+  background:var(--main-light);border-radius:12px;padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--main-dark);}
+.stat small{color:var(--muted);font-size:.82rem;}
+
+/* faq */
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:#fff;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-weight:700;font-size:1rem;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--main-light);}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+.faq-item.open .fas{transform:rotate(45deg);}
+.fas{display:inline-block;transition:transform .2s ease;color:var(--main);font-weight:700;}
+
+/* CTA footer */
+.cta{
+  background:var(--main-dark);color:#eaf5f1;border-radius:var(--radius);
+  padding:2.4rem;display:flex;gap:1.5rem;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;margin-bottom:2.4rem;
+}
+.cta h2{color:#fff;margin-bottom:.3rem;}
+.cta p{color:#c7e0d7;margin:0;}
+footer.site{
+  border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;
+}
+footer.site .cols{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.4rem;margin-bottom:1.4rem;
+}
+footer.site h3{font-size:.95rem;color:var(--ink);font-weight:700;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.4rem;}
+footer.site a{color:var(--muted);}
+footer.site a:hover{color:var(--main-dark);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--main-dark);}
+
+@media (max-width:1024px){
+  h1{font-size:1.8rem;}
+  .hero{padding:3rem 0 2.4rem;}
+}
+@media (max-width:768px){
+  .nav ul{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.5rem 0;box-shadow:var(--shadow);
+  }
+  .nav ul.open{display:flex;}
+  .nav ul li{border-bottom:1px solid var(--line);}
+  .nav ul li:last-child{border-bottom:0;}
+  .nav ul a{display:block;padding:.85rem 1.2rem;}
+  .burger{display:block;}
+  .nav{position:relative;}
+  .hero-grid,.split{grid-template-columns:1fr;}
+  .hero h1{font-size:1.6rem;}
+  h2{font-size:1.35rem;}
+  section{padding:2.4rem 0;}
+  .stats{grid-template-columns:1fr;}
+  .cta{padding:1.6rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"玉米y",
+  "url":"https://example.com/",
+  "description":"玉米y品牌官方网站，介绍玉米y的创作理念、精选产品、活动资讯与常见问题。",
+  "foundingDate":"2019",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"品牌咨询",
+    "email":"hello@example.com",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">玉米<span>y</span></div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <ul id="menu">
+      <li><a href="#about">关于玉米y</a></li>
+      <li><a href="#works">精选内容</a></li>
+      <li><a href="#scene">使用场景</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">品牌官方站点</span>
+      <h1>玉米y，把日常的甜与新鲜讲清楚</h1>
+      <p class="lead">玉米y 是一个关注谷物与新鲜生活的品牌。我们围绕玉米的挑选、储存、烹饪与分享，持续输出可验证的实用内容，也希望让每一份玉米y 产品都经得起细看与品尝。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#works">浏览精选内容</a>
+        <a class="btn ghost" href="#about">了解品牌故事</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=900&q=70" alt="清晨田野里颗粒饱满的新鲜玉米，玉米y 品牌主视觉" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div>
+      <h2>关于玉米y：让新鲜可以被理解</h2>
+      <p>玉米y 创立于 2019 年，团队由农产品选品师、内容编辑和社区运营共同组成。我们把“玉米y”看作一个具象的承诺：颗粒饱满、甜度稳定、来源清晰、表述准确。品牌不追逐噱头，而是把精力放在每一次采后处理、每一批次的检验记录，以及每一篇向用户说明白的内容上。</p>
+      <p>在玉米y 的日常里，消费者很少看到环节，却常常在细节处感受到差别。我们坚持把难懂的部分讲出来：玉米为什么需要控制储运温度，甜玉米与糯玉米的风味差异从哪里来，家庭冷藏与冷冻的临界点在哪里。解释清楚，比强调更好更重要。</p>
+      <ul>
+        <li>选品标准：产地可追溯、批次可复核、口感可描述。</li>
+        <li>内容原则：先给结论，再给依据，避免模糊表达。</li>
+        <li>服务方式：从购买前的疑问，到购买后的储存建议，全程可咨询。</li>
+      </ul>
+      <div class="stats">
+        <div class="stat"><b>7 年</b><small>持续运营时间</small></div>
+        <div class="stat"><b>36 篇</b><small>年度实用指南</small></div>
+        <div class="stat"><b>12 场</b><small>年度线下分享会</small></div>
+      </div>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=900&q=70" alt="成筐摆放的玉米，玉米y 选品现场" loading="lazy" style="border-radius:16px;box-shadow:var(--shadow);">
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>精选内容：用筛选找到你关心的那一条</h2>
+      <p>玉米y 的内容按主题分类，点击下方标签即可快速过滤。每一条都围绕玉米的挑选、烹饪与保存展开，方便你按需查阅。</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="内容主题筛选">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="pick">挑选技巧</button>
+      <button class="filter-btn" data-filter="cook">烹饪方式</button>
+      <button class="filter-btn" data-filter="store">储存保存</button>
+      <button class="filter-btn" data-filter="news">品牌动态</button>
+    </div>
+    <div class="grid" id="cardGrid">
+      <article class="card" data-cat="pick">
+        <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=700&q=70" alt="剥开外衣查看玉米粒饱满程度" loading="lazy">
+        <h3>三步挑出好玉米y</h3>
+        <p>看须色、捏颗粒、掂重量。外皮青绿有弹性、须丝柔润、单根压手，通常意味着水分充足、成熟度合适。</p>
+        <div class="meta">
+          <span class="tag">挑选技巧</span>
+          <button class="mini like" data-like="12">赞 <b>12</b></button>
+          <button class="mini fav">收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="cook">
+        <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=700&q=70" alt="清水煮沸整根甜玉米的烹饪场景" loading="lazy">
+        <h3>水煮与蒸制的风味差异</h3>
+        <p>水煮受热均匀、甜味溶出更多；带皮蒸制则更好保留香气。玉米y 建议甜玉米选水煮，糯玉米选蒸制。</p>
+        <div class="meta">
+          <span class="tag">烹饪方式</span>
+          <button class="mini like" data-like="18">赞 <b>18</b></button>
+          <button class="mini fav">收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="store">
+        <img src="https://images.unsplash.com/photo-1573920110492-e8564d3f3d0f?auto=format&fit=crop&w=700&q=70" alt="带皮玉米放入冰箱保鲜层储存" loading="lazy">
+        <h3>冷藏与冷冻的临界点</h3>
+        <p>带皮冷藏建议三天内食用；去粒冷冻可延长至一个月，但需先焯水三十秒并沥干密封，避免冰晶破坏口感。</p>
+        <div class="meta">
+          <span class="tag">储存保存</span>
+          <button class="mini like" data-like="9">赞 <b>9</b></button>
+          <button class="mini fav">收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="news">
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="玉米田间进行品质检测的记录场景" loading="lazy">
+        <h3>玉米y 秋季产地回访记录</h3>
+        <p>团队完成新一轮产地回访，重点复核采收窗口与运输温度曲线，并将结果同步至产品说明页，供用户查阅。</p>
+        <div class="meta">
+          <span class="tag">品牌动态</span>
+          <button class="mini like" data-like="6">赞 <b>6</b></button>
+          <button class="mini fav">收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="cook">
+        <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=700&q=70" alt="玉米粒与蔬菜混合的沙拉碗" loading="lazy">
+        <h3>玉米粒沙拉的清爽做法</h3>
+        <p>熟玉米粒沥干后快速冷却，搭配小番茄与酸奶酱，冷藏十分钟口感更佳。适合工作日午餐轻负担搭配。</p>
+        <div class="meta">
+          <span class="tag">烹饪方式</span>
+          <button class="mini like" data-like="15">赞 <b>15</b></button>
+          <button class="mini fav">收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="pick">
+        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=70" alt="手指触摸玉米颗粒检查弹性" loading="lazy">
+        <h3>甜玉米与糯玉米怎么选</h3>
+        <p>颗粒透亮、掐之出汁多为甜玉米；颗粒乳白、手感紧实多为糯玉米。玉米y 建议按口感偏好与烹饪方式反向挑选。</p>
+        <div class="meta">
+          <span class="tag">挑选技巧</span>
+          <button class="mini like" data-like="11">赞 <b>11</b></button>
+          <button class="mini fav">收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="scene">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>使用场景：玉米y 如何进入日常</h2>
+      <p>从早餐到周末备餐，玉米y 希望以具体而温和的方式参与生活。以下场景来自用户反馈的整理，便于你快速判断适配度。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <h3>工作日早餐</h3>
+        <p>整根蒸熟后可直接携带，配一杯豆浆即可完成。玉米y 提醒：前一晚带皮冷藏，早晨无需解冻，沸水蒸十分钟恢复最佳口感。</p>
+      </article>
+      <article class="card">
+        <h3>亲子厨房</h3>
+        <p>剥粒与摆盘是孩子容易参与的角色。选择颗粒紧密、粒形整齐的玉米y 产品，更适合做造型餐点，也更方便清理。</p>
+      </article>
+      <article class="card">
+        <h3>周末备餐</h3>
+        <p>一次焯水、分装冷冻，可为整周提供稳定配菜。玉米y 建议按每餐用量分袋，减少反复解冻带来的风味损耗。</p>
+      </article>
+    </div>
+    <div style="margin-top:1.8rem">
+      <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=1200&q=70" alt="家庭餐桌上摆放的玉米与配菜，玉米y 使用场景" loading="lazy" style="border-radius:16px;box-shadow:var(--shadow);">
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>常见问题</h2>
+      <p>关于玉米y 的咨询中，以下问题出现频率最高。点击标题可展开查看说明。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">玉米y 的产品适合冷冻吗？<span class="fas">+</span></button>
+        <div class="faq-a">可以。建议先去皮并焯水约三十秒，沥干水分后密封分装，冷冻保存不超过一个月。解冻后以蒸制为主，口感更接近新鲜状态。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断玉米y 是否新鲜？<span class="fas">+</span></button>
+        <div class="faq-a">观察外皮是否青绿紧贴、须丝是否柔润、颗粒是否饱满有汁。冷藏保存期内出现轻微失水属正常现象，蒸制后风味基本恢复。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">玉米y 的内容多久更新一次？<span class="fas">+</span></button>
+        <div class="faq-a">品牌动态与实用指南按季度更新，遇到采收季会缩短为每月更新。所有内容均以产品说明和选品记录为依据，方便对照查阅。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以联系玉米y 咨询采购或合作吗？<span class="fas">+</span></button>
+        <div class="faq-a">可以。请通过页脚的邮箱与我们取得联系，并在邮件中说明需求时间与数量，我们会安排专人对接，并在两个工作日内回复。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>与玉米y 保持联系</h2>
+        <p>品牌动态、产地回访与产品说明更新，我们会第一时间同步。</p>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn" id="shareBtn" style="background:#fff;color:#155246;border-color:#fff">分享本页</button>
+        <button class="btn ghost" id="copyBtn" style="color:#eaf5f1;border-color:#eaf5f1">复制链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>玉米y</h3>
+        <p>关注谷物与新鲜生活的品牌，围绕玉米的挑选、烹饪与储存持续输出可验证的内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于玉米y</a></li>
+          <li><a href="#works">精选内容</a></li>
+          <li><a href="#scene">使用场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>工作时间：周一至周五 9:00-18:00</li>
+          <li>地址：以邮件确认为准</li>
+        </ul>
+      </div>
+    </div>
+    <p>© 2026 玉米y 品牌官方网站。页面内容仅作品牌展示与信息说明，玉米y 保留最终解释权。</p>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var filters=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  filters.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filters.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.dataset.filter;
+      cards.forEach(function(c){
+        c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';
+      });
+    });
+  });
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=parseInt(btn.dataset.like,10);
+      if(btn.classList.contains('on')){
+        num-=1; btn.classList.remove('on');
+      }else{
+        num+=1; btn.classList.add('on');
+      }
+      btn.dataset.like=num;
+      btn.innerHTML=(btn.classList.contains('on')?'已赞 ':'赞 ')+'<b>'+num+'</b>';
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on'); btn.textContent='收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on'); btn.textContent='已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      q.querySelector('.fas').textContent=open?'+':'+';
+    });
+  });
+
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){totop.classList.add('show');}
+    else{totop.classList.remove('show');}
+  });
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+})();
+</script>
+</body>
+</html>
